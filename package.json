@@ -19,7 +19,7 @@
     "src"
   ],
   "scripts": {
-    "build": "tsc",
+    "build": "ncc build src/cache.ts -o dist --license licenses.txt",
     "lint": "eslint **/src/*.ts --cache --fix",
     "format": "prettier --write **/src/*.ts && git add .",
     "format-check": "prettier --check **/src/*.ts",
